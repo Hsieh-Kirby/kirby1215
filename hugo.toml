@@ -1,5 +1,5 @@
 baseURL = 'https://kirby1215.tw/'
-languageCode = 'zh-TW'
+locale = 'zh-TW'
 title = '謝科比的大雜把園地'
 defaultContentLanguage = 'zh-tw'
 timeZone = 'Asia/Taipei'
@@ -75,4 +75,4 @@ target = 'static'
 [[module.mounts]]
 source = 'nettenrikyo'
 target = 'static/legacy/nettenrikyo'
-excludeFiles = ['*.html', '**/*.html', '*.md', '**/*.md', '*.csv', '**/*.csv', '*.txt', '**/*.txt', 'triple/ask-anser.pdf']
+files = ['! *.html', '! **/*.html', '! *.md', '! **/*.md', '! *.csv', '! **/*.csv', '! *.txt', '! **/*.txt', '! triple/ask-anser.pdf']
